@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Fleet from "./components/Fleet";
@@ -42,7 +41,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white selection:bg-brand-pink selection:text-white">
+    <div className="min-h-screen bg-white selection:bg-brand-primary selection:text-white">
       <Navbar onBook={handleBookCar} />
       
       <main>
@@ -60,7 +59,6 @@ export default function App() {
       {/* Interactive Elements */}
       <FloatingActions />
       <MobileStickyBar />
-      <Analytics />
     </div>
   );
 }

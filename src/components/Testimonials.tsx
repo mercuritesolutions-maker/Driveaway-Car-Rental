@@ -12,7 +12,7 @@ const testimonials = [
   {
     name: "Maria Santos",
     role: "Local Resident",
-    content: "Faith Car Rental is my go-to whenever I need a car for family trips. Very affordable and reliable cars.",
+    content: "Driveaway Car Rental is my go-to whenever I need a car for family trips. Very affordable and reliable cars.",
     rating: 5,
     image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
   },
@@ -36,9 +36,9 @@ export default function Testimonials() {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl font-display font-extrabold mb-4"
           >
-            What Our <span className="text-brand-pink">Customers Say</span>
+            What Our <span className="text-brand-primary">Customers Say</span>
           </motion.h2>
-          <div className="flex justify-center gap-1 text-yellow-400 mb-4">
+          <div className="flex justify-center gap-1 text-brand-accent mb-4">
             {[...Array(5)].map((_, i) => (
               <Star key={i} size={24} fill="currentColor" />
             ))}
@@ -56,17 +56,17 @@ export default function Testimonials() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="relative bg-brand-light p-10 rounded-[2.5rem] border border-gray-100 hover:border-brand-pink/30 transition-all group"
+              className="relative bg-brand-light p-10 rounded-[2.5rem] border border-gray-100 hover:border-brand-primary/30 transition-all group"
             >
-              <Quote size={40} className="absolute top-8 right-8 text-brand-pink/10 group-hover:text-brand-pink/20 transition-colors" />
+              <Quote size={40} className="absolute top-8 right-8 text-brand-primary/10 group-hover:text-brand-primary/20 transition-colors" />
               
-              <div className="flex gap-1 text-yellow-400 mb-6">
+              <div className="flex gap-1 text-brand-accent mb-6">
                 {[...Array(testimonial.rating)].map((_, i) => (
                   <Star key={i} size={16} fill="currentColor" />
                 ))}
               </div>
               
-              <p className="text-brand-black text-lg font-medium leading-relaxed mb-8 italic">
+              <p className="text-brand-secondary text-lg font-medium leading-relaxed mb-8 italic">
                 "{testimonial.content}"
               </p>
               
@@ -78,7 +78,7 @@ export default function Testimonials() {
                   referrerPolicy="no-referrer"
                 />
                 <div>
-                  <h4 className="font-display font-bold text-brand-black">{testimonial.name}</h4>
+                  <h4 className="font-display font-bold text-brand-secondary">{testimonial.name}</h4>
                   <p className="text-brand-gray text-sm">{testimonial.role}</p>
                 </div>
               </div>

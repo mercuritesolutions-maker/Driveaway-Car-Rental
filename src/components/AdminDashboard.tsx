@@ -85,23 +85,23 @@ export default function AdminDashboard() {
       <div className="min-h-screen bg-brand-light flex items-center justify-center p-4">
         <div className="bg-white p-8 rounded-3xl shadow-xl w-full max-w-md">
           <div className="flex justify-center mb-6">
-            <div className="w-16 h-16 bg-brand-pink/10 text-brand-pink rounded-full flex items-center justify-center">
+            <div className="w-16 h-16 bg-brand-primary/10 text-brand-primary rounded-full flex items-center justify-center">
               <Lock size={32} />
             </div>
           </div>
           <h1 className="text-2xl font-display font-bold text-center mb-6">Admin Login</h1>
           <form onSubmit={handleLogin} className="space-y-4">
             <div>
-              <label className="text-sm font-bold text-brand-black">Password</label>
+              <label className="text-sm font-bold text-brand-secondary">Password</label>
               <input 
                 type="password" 
-                className="w-full mt-1 px-4 py-3 bg-brand-light border border-gray-100 rounded-xl focus:outline-none focus:border-brand-pink"
+                className="w-full mt-1 px-4 py-3 bg-brand-light border border-gray-100 rounded-xl focus:outline-none focus:border-brand-primary"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
               />
             </div>
-            <button type="submit" className="w-full bg-brand-black hover:bg-brand-pink text-white py-3 rounded-xl font-bold transition-colors">
+            <button type="submit" className="w-full bg-brand-secondary hover:bg-brand-primary text-white py-3 rounded-xl font-bold transition-colors">
               Access Dashboard
             </button>
           </form>
@@ -114,14 +114,14 @@ export default function AdminDashboard() {
     <div className="min-h-screen bg-brand-light">
       <nav className="bg-white shadow-sm border-b border-gray-100 px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <a href="/" className="text-brand-gray hover:text-brand-pink"><ChevronLeft size={24} /></a>
-          <LayoutDashboard size={24} className="text-brand-pink" />
+          <a href="/" className="text-brand-gray hover:text-brand-primary"><ChevronLeft size={24} /></a>
+          <LayoutDashboard size={24} className="text-brand-primary" />
           <span className="font-display font-bold text-xl">Fleet Availability</span>
         </div>
         <button 
           onClick={handleSave}
           disabled={loading}
-          className="bg-brand-pink hover:bg-brand-pink-dark text-white px-6 py-2.5 rounded-full font-bold flex items-center gap-2 transition-all disabled:opacity-50"
+          className="bg-brand-primary hover:bg-brand-primary/90 text-white px-6 py-2.5 rounded-full font-bold flex items-center gap-2 transition-all disabled:opacity-50"
         >
           {loading ? <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" /> : <Save size={18} />}
           Save Changes

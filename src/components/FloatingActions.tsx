@@ -17,13 +17,13 @@ export default function FloatingActions() {
           >
             {/* Phone Call Button */}
             <motion.a
-              href="tel:09776856491"
+              href="tel:+630000000000"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="flex items-center gap-3 bg-white text-brand-black px-4 py-3 rounded-2xl shadow-xl border border-gray-100 font-bold group"
+              className="flex items-center gap-3 bg-white text-brand-secondary px-4 py-3 rounded-2xl shadow-xl border border-gray-100 font-bold group"
             >
-              <span className="text-sm group-hover:text-brand-pink transition-colors">Call 0977 685 6491</span>
-              <div className="w-10 h-10 bg-brand-teal text-white rounded-xl flex items-center justify-center shadow-lg shadow-brand-teal/20">
+              <span className="text-sm group-hover:text-brand-primary transition-colors">Call +63 000 000 0000</span>
+              <div className="w-10 h-10 bg-brand-accent text-white rounded-xl flex items-center justify-center shadow-lg shadow-brand-accent/20">
                 <Phone size={20} />
               </div>
             </motion.a>
@@ -35,10 +35,10 @@ export default function FloatingActions() {
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="flex items-center gap-3 bg-white text-brand-black px-4 py-3 rounded-2xl shadow-xl border border-gray-100 font-bold group"
+              className="flex items-center gap-3 bg-white text-brand-secondary px-4 py-3 rounded-2xl shadow-xl border border-gray-100 font-bold group"
             >
-              <span className="text-sm group-hover:text-brand-pink transition-colors">Chat on Messenger</span>
-              <div className="w-10 h-10 bg-brand-pink text-white rounded-xl flex items-center justify-center shadow-lg shadow-brand-pink/20">
+              <span className="text-sm group-hover:text-brand-primary transition-colors">Chat on Messenger</span>
+              <div className="w-10 h-10 bg-brand-primary text-white rounded-xl flex items-center justify-center shadow-lg shadow-brand-primary/20">
                 <MessageCircle size={20} />
               </div>
             </motion.a>
@@ -52,12 +52,12 @@ export default function FloatingActions() {
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.9 }}
         className={`w-16 h-16 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 ${
-          isOpen ? "bg-brand-black text-white rotate-90" : "bg-brand-pink text-white animate-pulse-slow shadow-brand-pink/40"
+          isOpen ? "bg-brand-secondary text-white rotate-90" : "bg-brand-primary text-white animate-pulse-slow shadow-brand-primary/40"
         }`}
       >
         {isOpen ? <X size={32} /> : <MessageSquare size={32} />}
         {!isOpen && (
-          <span className="absolute -top-2 -right-2 w-6 h-6 bg-brand-teal rounded-full flex items-center justify-center text-[10px] font-bold text-brand-black border-2 border-white">
+          <span className="absolute -top-2 -right-2 w-6 h-6 bg-brand-accent rounded-full flex items-center justify-center text-[10px] font-bold text-brand-secondary border-2 border-white">
             !
           </span>
         )}

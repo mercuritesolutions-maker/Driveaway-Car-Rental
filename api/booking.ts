@@ -18,7 +18,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     const htmlContent = `
       <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #111827;">
-        <h2 style="color: #FF0088; border-bottom: 2px solid #F8F9FA; padding-bottom: 10px;">New Booking Request</h2>
+        <h2 style="color: #2563eb; border-bottom: 2px solid #F8FAFC; padding-bottom: 10px;">New Booking Request</h2>
         <p>You have received a new booking request from your website.</p>
         
         <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
@@ -34,8 +34,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     `;
 
     const data = await resend.emails.send({
-      from: 'Faith Car Rental <onboarding@resend.dev>', // Keep onboarding@resend.dev unless user verifies domain in Resend
-      to: 'Le.advena08@gmail.com', // Target email
+      from: 'Driveaway Car Rental <onboarding@resend.dev>', // Keep onboarding@resend.dev unless user verifies domain in Resend
+      to: 'le.advena08@gmail.com', // Target email
       subject: `New Booking Request: ${name} - ${vehicle}`,
       html: htmlContent,
     });

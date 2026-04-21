@@ -69,9 +69,9 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
   return (
     <section id="booking" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-brand-black rounded-[3rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+        <div className="bg-brand-secondary rounded-[3rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row">
           {/* Contact Info Side */}
-          <div className="lg:w-2/5 p-12 lg:p-16 bg-gradient-to-br from-brand-black to-brand-black/80 text-white flex flex-col justify-between">
+          <div className="lg:w-2/5 p-12 lg:p-16 bg-gradient-to-br from-brand-secondary to-brand-secondary/80 text-white flex flex-col justify-between">
             <div>
               <motion.h2
                 initial={{ opacity: 0, y: 20 }}
@@ -79,7 +79,7 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
                 viewport={{ once: true }}
                 className="text-4xl font-display font-extrabold mb-6"
               >
-                Ready to <span className="text-brand-pink">Book?</span>
+                Ready to <span className="text-brand-primary">Book?</span>
               </motion.h2>
               <p className="text-white/60 text-lg mb-12">
                 Fill out the form below to send your booking request directly to our team. We'll review your details and contact you shortly.
@@ -87,18 +87,18 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
 
               <div className="space-y-8">
                 <div className="flex items-start gap-6">
-                  <div className="w-12 h-12 bg-brand-pink/20 rounded-2xl flex items-center justify-center text-brand-pink shrink-0">
+                  <div className="w-12 h-12 bg-brand-primary/20 rounded-2xl flex items-center justify-center text-brand-primary shrink-0">
                     <Phone size={24} />
                   </div>
                   <div>
                     <p className="text-white/40 text-sm font-bold uppercase tracking-widest mb-1">Call Us</p>
-                    <a href="tel:09776856491" className="text-xl font-bold hover:text-brand-pink transition-colors">
-                      0977 685 6491
+                    <a href="tel:+630000000000" className="text-xl font-bold hover:text-brand-primary transition-colors">
+                      +63 000 000 0000
                     </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-6">
-                  <div className="w-12 h-12 bg-brand-pink/20 rounded-2xl flex items-center justify-center text-brand-pink shrink-0">
+                  <div className="w-12 h-12 bg-brand-primary/20 rounded-2xl flex items-center justify-center text-brand-primary shrink-0">
                     <MapPin size={24} />
                   </div>
                   <div>
@@ -130,7 +130,7 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
                 animate={{ opacity: 1, scale: 1 }}
                 className="h-full flex flex-col items-center justify-center text-center py-20"
               >
-                <div className="w-20 h-20 bg-brand-teal/10 text-brand-teal rounded-full flex items-center justify-center mb-6">
+                <div className="w-20 h-20 bg-brand-primary/10 text-brand-primary rounded-full flex items-center justify-center mb-6">
                   <Send size={40} />
                 </div>
                 <h3 className="text-3xl font-display font-bold mb-4">Request Sent!</h3>
@@ -139,7 +139,7 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
                 </p>
                 <button
                   onClick={() => setIsSubmitted(false)}
-                  className="mt-8 text-brand-pink font-bold hover:underline"
+                  className="mt-8 text-brand-primary font-bold hover:underline"
                 >
                   Send another request
                 </button>
@@ -148,27 +148,27 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-brand-black flex items-center gap-2">
-                      <User size={16} className="text-brand-pink" /> Full Name*
+                    <label className="text-sm font-bold text-brand-secondary flex items-center gap-2">
+                      <User size={16} className="text-brand-primary" /> Full Name*
                     </label>
                     <input
                       required
                       type="text"
                       placeholder="Juan Dela Cruz"
-                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-pink/20 focus:border-brand-pink transition-all"
+                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary transition-all"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-brand-black flex items-center gap-2">
-                      <Phone size={16} className="text-brand-pink" /> Phone Number*
+                    <label className="text-sm font-bold text-brand-secondary flex items-center gap-2">
+                      <Phone size={16} className="text-brand-primary" /> Phone Number*
                     </label>
                     <input
                       required
                       type="tel"
                       placeholder="0912 345 6789"
-                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-pink/20 focus:border-brand-pink transition-all"
+                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary transition-all"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                     />
@@ -177,23 +177,23 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-brand-black flex items-center gap-2">
-                      <Calendar size={16} className="text-brand-pink" /> Pickup Date & Time
+                    <label className="text-sm font-bold text-brand-secondary flex items-center gap-2">
+                      <Calendar size={16} className="text-brand-primary" /> Pickup Date & Time
                     </label>
                     <input
                       type="datetime-local"
-                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-pink/20 focus:border-brand-pink transition-all"
+                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary transition-all"
                       value={formData.pickupDate}
                       onChange={(e) => setFormData({ ...formData, pickupDate: e.target.value })}
                     />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-brand-black flex items-center gap-2">
-                      <Calendar size={16} className="text-brand-pink" /> Return Date & Time
+                    <label className="text-sm font-bold text-brand-secondary flex items-center gap-2">
+                      <Calendar size={16} className="text-brand-primary" /> Return Date & Time
                     </label>
                     <input
                       type="datetime-local"
-                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-pink/20 focus:border-brand-pink transition-all"
+                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary transition-all"
                       value={formData.returnDate}
                       onChange={(e) => setFormData({ ...formData, returnDate: e.target.value })}
                     />
@@ -202,11 +202,11 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-brand-black flex items-center gap-2">
-                      <Car size={16} className="text-brand-pink" /> Preferred Vehicle
+                    <label className="text-sm font-bold text-brand-secondary flex items-center gap-2">
+                      <Car size={16} className="text-brand-primary" /> Preferred Vehicle
                     </label>
                     <select
-                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-pink/20 focus:border-brand-pink transition-all appearance-none"
+                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary transition-all appearance-none"
                       value={formData.vehicle}
                       onChange={(e) => setFormData({ ...formData, vehicle: e.target.value })}
                     >
@@ -226,11 +226,11 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
                     </select>
                   </div>
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-brand-black flex items-center gap-2">
-                      <User size={16} className="text-brand-pink" /> With Driver?
+                    <label className="text-sm font-bold text-brand-secondary flex items-center gap-2">
+                      <User size={16} className="text-brand-primary" /> With Driver?
                     </label>
                     <select
-                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-pink/20 focus:border-brand-pink transition-all appearance-none"
+                      className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary transition-all appearance-none"
                       value={formData.withDriver}
                       onChange={(e) => setFormData({ ...formData, withDriver: e.target.value })}
                     >
@@ -241,11 +241,11 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-sm font-bold text-brand-black">Additional Message</label>
+                  <label className="text-sm font-bold text-brand-secondary">Additional Message</label>
                   <textarea
                     rows={4}
                     placeholder="Any special requests or instructions?"
-                    className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-pink/20 focus:border-brand-pink transition-all resize-none"
+                    className="w-full px-6 py-4 bg-brand-light border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary transition-all resize-none"
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   ></textarea>
@@ -261,7 +261,7 @@ export default function BookingForm({ selectedCar, availability = {} }: { select
                   <button
                     type="submit"
                     disabled={isLoading}
-                    className="w-full bg-brand-black hover:bg-brand-pink text-white py-5 rounded-2xl font-bold flex items-center justify-center gap-3 transition-all shadow-xl hover:shadow-brand-pink/20 disabled:opacity-70 disabled:cursor-not-allowed"
+                    className="w-full bg-brand-secondary hover:bg-brand-primary text-white py-5 rounded-2xl font-bold flex items-center justify-center gap-3 transition-all shadow-xl hover:shadow-brand-primary/20 disabled:opacity-70 disabled:cursor-not-allowed"
                   >
                     {isLoading ? (
                       <div className="w-6 h-6 border-2 border-white/30 border-t-white rounded-full animate-spin" />

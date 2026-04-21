@@ -125,7 +125,7 @@ export default function Fleet({ onBook, availability = {} }: { onBook: (carName:
             viewport={{ once: true }}
             className="text-4xl md:text-5xl font-display font-extrabold mb-4"
           >
-            Our <span className="text-brand-pink">Fleet</span>
+            Our <span className="text-brand-primary">Fleet</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -148,7 +148,7 @@ export default function Fleet({ onBook, availability = {} }: { onBook: (carName:
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className={`group bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 transition-all duration-500 ${isAvailable ? 'hover:shadow-2xl hover:shadow-brand-pink/10' : 'opacity-75 grayscale-[0.3]'}`}
+              className={`group bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 transition-all duration-500 ${isAvailable ? 'hover:shadow-2xl hover:shadow-brand-primary/10' : 'opacity-75 grayscale-[0.3]'}`}
             >
               <div className="relative h-60 overflow-hidden">
                 <img
@@ -161,42 +161,42 @@ export default function Fleet({ onBook, availability = {} }: { onBook: (carName:
                 
                 {/* Booked Overlay */}
                 {!isAvailable && (
-                  <div className="absolute inset-0 bg-brand-black/40 backdrop-blur-[2px] flex items-center justify-center z-10">
-                    <div className="bg-red-500 text-white font-extrabold px-6 py-2 rounded-full uppercase tracking-widest shadow-xl transform -rotate-6 border border-white/20">
+                  <div className="absolute inset-0 bg-brand-secondary/40 backdrop-blur-[2px] flex items-center justify-center z-10">
+                    <div className="bg-brand-secondary/80 text-white font-extrabold px-6 py-2 rounded-full uppercase tracking-widest shadow-xl transform -rotate-6 border border-white/20">
                       Currently Booked
                     </div>
                   </div>
                 )}
 
-                <div className={`absolute top-4 left-4 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider z-20 ${isAvailable ? 'bg-brand-pink' : 'bg-gray-600'}`}>
+                <div className={`absolute top-4 left-4 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider z-20 ${isAvailable ? 'bg-brand-primary' : 'bg-gray-600'}`}>
                   {vehicle.type}
                 </div>
                 <div className={`absolute bottom-4 right-4 backdrop-blur-md px-4 py-2 rounded-2xl shadow-lg z-20 ${isAvailable ? 'bg-white/90' : 'bg-white/70'}`}>
-                  <span className={`font-extrabold text-xl ${isAvailable ? 'text-brand-pink' : 'text-gray-500'}`}>₱{vehicle.price}</span>
+                  <span className={`font-extrabold text-xl ${isAvailable ? 'text-brand-primary' : 'text-gray-500'}`}>₱{vehicle.price}</span>
                   <span className="text-brand-gray text-xs font-medium ml-1">/day</span>
                 </div>
               </div>
 
               <div className="p-8">
-                <h3 className="text-2xl font-display font-bold mb-6 group-hover:text-brand-pink transition-colors">
+                <h3 className="text-2xl font-display font-bold mb-6 group-hover:text-brand-primary transition-colors">
                   {vehicle.name}
                 </h3>
 
                 <div className="grid grid-cols-2 gap-y-4 gap-x-2 mb-8">
                   <div className="flex items-center gap-2 text-brand-gray">
-                    <Users size={18} className="text-brand-teal" />
+                    <Users size={18} className="text-brand-primary/60" />
                     <span className="text-sm font-medium">{vehicle.seats} Seats</span>
                   </div>
                   <div className="flex items-center gap-2 text-brand-gray">
-                    <Settings size={18} className="text-brand-teal" />
+                    <Settings size={18} className="text-brand-primary/60" />
                     <span className="text-sm font-medium">{vehicle.transmission}</span>
                   </div>
                   <div className="flex items-center gap-2 text-brand-gray">
-                    <Fuel size={18} className="text-brand-teal" />
+                    <Fuel size={18} className="text-brand-primary/60" />
                     <span className="text-sm font-medium">{vehicle.fuel}</span>
                   </div>
                   <div className="flex items-center gap-2 text-brand-gray">
-                    <Wind size={18} className="text-brand-teal" />
+                    <Wind size={18} className="text-brand-primary/60" />
                     <span className="text-sm font-medium">{vehicle.ac}</span>
                   </div>
                 </div>
@@ -204,7 +204,7 @@ export default function Fleet({ onBook, availability = {} }: { onBook: (carName:
                 <button
                   onClick={() => isAvailable && onBook(vehicle.name)}
                   disabled={!isAvailable}
-                  className={`w-full py-4 rounded-2xl font-bold flex items-center justify-center gap-2 transition-all ${isAvailable ? 'bg-brand-black hover:bg-brand-pink text-white group-hover:shadow-lg group-hover:shadow-brand-pink/20' : 'bg-gray-100 text-gray-400 cursor-not-allowed'}`}
+                  className={`w-full py-4 rounded-2xl font-bold flex items-center justify-center gap-2 transition-all ${isAvailable ? 'bg-brand-secondary hover:bg-brand-primary text-white group-hover:shadow-lg group-hover:shadow-brand-primary/20' : 'bg-gray-100 text-gray-400 cursor-not-allowed'}`}
                 >
                   <Car size={20} />
                   {isAvailable ? "Book This Car" : "Unavailable"}

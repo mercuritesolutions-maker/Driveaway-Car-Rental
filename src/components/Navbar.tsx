@@ -31,11 +31,11 @@ export default function Navbar({ onBook }: { onBook: (carName: string) => void }
         <div className="flex justify-between items-center">
           <div className="flex items-center">
             <a href="#home" className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-brand-pink rounded-lg flex items-center justify-center text-white font-bold text-xl">
-                F
+              <div className="w-10 h-10 bg-brand-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                D
               </div>
-              <span className={`text-xl font-display font-bold tracking-tight ${isScrolled ? "text-brand-black" : "text-white"}`}>
-                Faith <span className="text-brand-pink">Car Rental</span>
+              <span className={`text-xl font-display font-bold tracking-tight ${isScrolled ? "text-brand-secondary" : "text-white"}`}>
+                Driveaway <span className="text-brand-primary">Car Rental</span>
               </span>
             </a>
           </div>
@@ -46,8 +46,8 @@ export default function Navbar({ onBook }: { onBook: (carName: string) => void }
               <a
                 key={link.name}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-brand-pink ${
-                  isScrolled ? "text-brand-black" : "text-white"
+                className={`text-sm font-medium transition-colors hover:text-brand-primary ${
+                  isScrolled ? "text-brand-secondary" : "text-white"
                 }`}
               >
                 {link.name}
@@ -55,7 +55,7 @@ export default function Navbar({ onBook }: { onBook: (carName: string) => void }
             ))}
             <button
               onClick={() => onBook("")}
-              className="bg-brand-pink hover:bg-brand-pink-dark text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all transform hover:scale-105 flex items-center gap-2 shadow-lg shadow-brand-pink/20 cursor-pointer"
+              className="bg-brand-primary hover:bg-brand-primary/90 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all transform hover:scale-105 flex items-center gap-2 shadow-lg shadow-brand-primary/20 cursor-pointer"
             >
               <MessageCircle size={18} />
               Book Now
@@ -66,7 +66,7 @@ export default function Navbar({ onBook }: { onBook: (carName: string) => void }
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className={`${isScrolled ? "text-brand-black" : "text-white"}`}
+              className={`${isScrolled ? "text-brand-secondary" : "text-white"}`}
             >
               {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
             </button>
@@ -86,7 +86,7 @@ export default function Navbar({ onBook }: { onBook: (carName: string) => void }
               key={link.name}
               href={link.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-lg font-medium text-brand-black hover:text-brand-pink py-2 border-b border-gray-50"
+              className="text-lg font-medium text-brand-secondary hover:text-brand-primary py-2 border-b border-gray-50"
             >
               {link.name}
             </a>
@@ -97,17 +97,17 @@ export default function Navbar({ onBook }: { onBook: (carName: string) => void }
                 onBook("");
                 setIsMobileMenuOpen(false);
               }}
-              className="bg-brand-pink text-white text-center py-4 rounded-xl font-bold flex items-center justify-center gap-2 cursor-pointer"
+              className="bg-brand-primary text-white text-center py-4 rounded-xl font-bold flex items-center justify-center gap-2 cursor-pointer"
             >
               <MessageCircle size={20} />
               Book Now
             </button>
             <a
-              href="tel:09776856491"
-              className="bg-brand-black text-white text-center py-4 rounded-xl font-bold flex items-center justify-center gap-2"
+              href="tel:+630000000000"
+              className="bg-brand-secondary text-white text-center py-4 rounded-xl font-bold flex items-center justify-center gap-2"
             >
               <Phone size={20} />
-              Call 0977 685 6491
+              Call +63 000 000 0000
             </a>
           </div>
         </motion.div>

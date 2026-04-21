@@ -36,7 +36,7 @@ export default function WhyUs() {
               viewport={{ once: true }}
             >
               <h2 className="text-4xl md:text-5xl font-display font-extrabold mb-6 leading-tight">
-                Why Choose <span className="text-brand-pink">Faith Car Rental?</span>
+                Why Choose <span className="text-brand-primary">Driveaway Car Rental?</span>
               </h2>
               <p className="text-brand-gray text-lg mb-10 leading-relaxed">
                 We are more than just a car rental service. We are your partners in exploring the beauty of Northern Cebu. Our commitment to quality and customer satisfaction is what sets us apart.
@@ -52,7 +52,7 @@ export default function WhyUs() {
                     transition={{ delay: index * 0.1 }}
                     className="flex flex-col gap-4"
                   >
-                    <div className="w-14 h-14 bg-brand-pink/10 rounded-2xl flex items-center justify-center text-brand-pink">
+                    <div className="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary">
                       <feature.icon size={28} />
                     </div>
                     <div>
@@ -78,18 +78,18 @@ export default function WhyUs() {
                 className="w-full h-[600px] object-cover"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-black/60 to-transparent"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-secondary/60 to-transparent"></div>
               <div className="absolute bottom-10 left-10 right-10 bg-white/10 backdrop-blur-xl border border-white/20 p-8 rounded-3xl">
                 <p className="text-white text-xl font-display font-bold mb-2 italic">
                   "The best car rental experience in Bogo! The car was clean and the process was so fast."
                 </p>
-                <p className="text-brand-pink font-bold">— Happy Customer</p>
+                <p className="text-brand-primary font-bold">— Happy Customer</p>
               </div>
             </motion.div>
             
             {/* Decorative Elements */}
-            <div className="absolute -top-10 -right-10 w-40 h-40 bg-brand-pink/10 rounded-full blur-3xl -z-0"></div>
-            <div className="absolute -bottom-10 -left-10 w-60 h-60 bg-brand-teal/10 rounded-full blur-3xl -z-0"></div>
+            <div className="absolute -top-10 -right-10 w-40 h-40 bg-brand-primary/10 rounded-full blur-3xl -z-0"></div>
+            <div className="absolute -bottom-10 -left-10 w-60 h-60 bg-brand-accent/10 rounded-full blur-3xl -z-0"></div>
           </div>
         </div>
       </div>

@@ -24,7 +24,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method === 'POST') {
     const { password, updates } = req.body;
     
-    const adminPassword = process.env.ADMIN_PASSWORD || 'faithadmin123';
+    const adminPassword = process.env.ADMIN_PASSWORD || 'driveawayadmin123';
     
     if (password !== adminPassword) {
       return res.status(401).json({ error: 'Unauthorized. Invalid Password.' });

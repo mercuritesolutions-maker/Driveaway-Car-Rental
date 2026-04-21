@@ -13,8 +13,8 @@ export default function Hero() {
           referrerPolicy="no-referrer"
           fetchPriority="high"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-brand-black/90 via-brand-black/60 to-transparent"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-brand-black/40 to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-brand-secondary/95 via-brand-secondary/70 to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-brand-secondary/50 to-transparent"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
@@ -25,13 +25,13 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="flex items-center gap-2 mb-6"
           >
-            <div className="flex text-yellow-400">
+            <div className="flex text-brand-accent">
               {[...Array(5)].map((_, i) => (
                 <Star key={i} size={16} fill="currentColor" />
               ))}
             </div>
             <span className="text-white/80 text-sm font-medium tracking-wide uppercase">
-              Trusted by Locals & Tourists in Bogo City
+              Top Rated Service in Northern Cebu
             </span>
           </motion.div>
 
@@ -41,7 +41,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-5xl md:text-7xl font-display font-extrabold text-white leading-[1.1] mb-6"
           >
-            Affordable <span className="text-brand-pink">Car Rental</span> in Bogo City, Cebu
+            Premium <span className="text-brand-primary">Car Rental</span> for Your Next Journey
           </motion.h1>
 
           <motion.p
@@ -50,7 +50,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-lg md:text-xl text-white/90 mb-10 leading-relaxed"
           >
-            Self-drive or with professional driver. Fast booking, trusted local service, and clean, reliable vehicles for your next adventure.
+            Experience ultimate freedom with Driveaway Car Rental. Reliable vehicles, transparent pricing, and exceptional service in Bogo City and beyond.
           </motion.p>
 
           <motion.div
@@ -63,14 +63,14 @@ export default function Hero() {
               href="https://www.facebook.com/messages/t/61570400559695/"
               target="_blank"
               rel="noopener noreferrer"
-              className="group bg-brand-pink hover:bg-brand-pink-dark text-white px-8 py-5 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 transition-all transform hover:scale-105 shadow-2xl shadow-brand-pink/30"
+              className="group bg-brand-primary hover:bg-brand-primary/90 text-white px-8 py-5 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 transition-all transform hover:scale-105 shadow-2xl shadow-brand-primary/30"
             >
               <MessageCircle size={24} />
               Book via Messenger
               <ChevronRight size={20} className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a
-              href="tel:09776856491"
+              href="tel:+630000000000"
               className="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white px-8 py-5 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 transition-all"
             >
               <Phone size={24} />
@@ -85,16 +85,16 @@ export default function Hero() {
             className="mt-12 flex flex-wrap gap-8 text-white/70"
           >
             <div className="flex items-center gap-2">
-              <div className="w-2 h-2 bg-brand-teal rounded-full"></div>
-              <span className="text-sm font-medium">Fast Response</span>
+              <div className="w-2 h-2 bg-brand-accent rounded-full"></div>
+              <span className="text-sm font-medium">Instant Booking</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-2 h-2 bg-brand-teal rounded-full"></div>
-              <span className="text-sm font-medium">Flexible Pickup</span>
+              <div className="w-2 h-2 bg-brand-accent rounded-full"></div>
+              <span className="text-sm font-medium">Flexible Terms</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-2 h-2 bg-brand-teal rounded-full"></div>
-              <span className="text-sm font-medium">Clean Vehicles</span>
+              <div className="w-2 h-2 bg-brand-accent rounded-full"></div>
+              <span className="text-sm font-medium">24/7 Support</span>
             </div>
           </motion.div>
         </div>

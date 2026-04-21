@@ -2,17 +2,17 @@ import { Facebook, Phone, Mail, MapPin, Instagram, Twitter } from "lucide-react"
 
 export default function Footer() {
   return (
-    <footer className="bg-brand-black text-white pt-24 pb-12">
+    <footer className="bg-brand-secondary text-white pt-24 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           {/* Brand Column */}
           <div className="space-y-8">
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-brand-pink rounded-lg flex items-center justify-center text-white font-bold text-xl">
-                F
+              <div className="w-10 h-10 bg-brand-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                D
               </div>
               <span className="text-2xl font-display font-bold tracking-tight">
-                Faith <span className="text-brand-pink">Car Rental</span>
+                Driveaway <span className="text-brand-primary">Car Rental</span>
               </span>
             </div>
             <p className="text-white/60 leading-relaxed">
@@ -23,14 +23,14 @@ export default function Footer() {
                 href="https://www.facebook.com/profile.php?id=61570400559695"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 bg-white/5 hover:bg-brand-pink rounded-full flex items-center justify-center transition-all"
+                className="w-10 h-10 bg-white/5 hover:bg-brand-primary rounded-full flex items-center justify-center transition-all"
               >
                 <Facebook size={20} />
               </a>
-              <a href="#" className="w-10 h-10 bg-white/5 hover:bg-brand-pink rounded-full flex items-center justify-center transition-all">
+              <a href="#" className="w-10 h-10 bg-white/5 hover:bg-brand-primary rounded-full flex items-center justify-center transition-all">
                 <Instagram size={20} />
               </a>
-              <a href="#" className="w-10 h-10 bg-white/5 hover:bg-brand-pink rounded-full flex items-center justify-center transition-all">
+              <a href="#" className="w-10 h-10 bg-white/5 hover:bg-brand-primary rounded-full flex items-center justify-center transition-all">
                 <Twitter size={20} />
               </a>
             </div>
@@ -44,9 +44,9 @@ export default function Footer() {
                 <li key={link}>
                   <a
                     href={`#${link.toLowerCase().replace(" ", "-")}`}
-                    className="text-white/60 hover:text-brand-pink transition-colors flex items-center gap-2"
+                    className="text-white/60 hover:text-brand-primary transition-colors flex items-center gap-2"
                   >
-                    <div className="w-1.5 h-1.5 bg-brand-pink rounded-full"></div>
+                    <div className="w-1.5 h-1.5 bg-brand-primary rounded-full"></div>
                     {link}
                   </a>
                 </li>
@@ -59,18 +59,18 @@ export default function Footer() {
             <h4 className="text-xl font-display font-bold mb-8">Contact Us</h4>
             <ul className="space-y-6">
               <li className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-brand-pink shrink-0">
+                <div className="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-brand-primary shrink-0">
                   <Phone size={20} />
                 </div>
                 <div>
                   <p className="text-white/40 text-xs font-bold uppercase tracking-widest mb-1">Phone</p>
-                  <a href="tel:09776856491" className="font-bold hover:text-brand-pink transition-colors">
-                    0977 685 6491
+                  <a href="tel:+630000000000" className="font-bold hover:text-brand-primary transition-colors">
+                    +63 000 000 0000
                   </a>
                 </div>
               </li>
               <li className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-brand-pink shrink-0">
+                <div className="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-brand-primary shrink-0">
                   <MapPin size={20} />
                 </div>
                 <div>
@@ -80,13 +80,13 @@ export default function Footer() {
                 </div>
               </li>
               <li className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-brand-pink shrink-0">
+                <div className="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-brand-primary shrink-0">
                   <Mail size={20} />
                 </div>
                 <div>
                   <p className="text-white/40 text-xs font-bold uppercase tracking-widest mb-1">Email</p>
-                  <a href="mailto:info@faithcarrental.com" className="font-bold hover:text-brand-pink transition-colors">
-                    info@faithcarrental.com
+                  <a href="mailto:le.advena08@gmail.com" className="font-bold hover:text-brand-primary transition-colors">
+                    le.advena08@gmail.com
                   </a>
                 </div>
               </li>
@@ -112,7 +112,7 @@ export default function Footer() {
 
         <div className="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-white/40 text-sm">
-            © {new Date().getFullYear()} Faith Car Rental. All rights reserved.
+            © {new Date().getFullYear()} Driveaway Car Rental. All rights reserved.
           </p>
           <div className="flex gap-8 text-white/40 text-sm">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
