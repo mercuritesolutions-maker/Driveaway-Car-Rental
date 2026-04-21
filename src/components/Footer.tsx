@@ -111,9 +111,14 @@ export default function Footer() {
         </div>
 
         <div className="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="text-white/40 text-sm">
-            © {new Date().getFullYear()} Driveaway Car Rental. All rights reserved.
-          </p>
+          <div className="flex flex-col gap-2">
+            <p className="text-white/40 text-sm">
+              © {new Date().getFullYear()} Driveaway Car Rental. All rights reserved.
+            </p>
+            <p className="text-white/30 text-xs font-medium tracking-wider uppercase">
+              Made by <span className="text-brand-primary/60 font-bold">Mercurite Solutions</span>
+            </p>
+          </div>
           <div className="flex gap-8 text-white/40 text-sm">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

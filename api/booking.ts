@@ -34,8 +34,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     `;
 
     const data = await resend.emails.send({
-      from: 'Driveaway Car Rental <onboarding@resend.dev>', // Keep onboarding@resend.dev unless user verifies domain in Resend
-      to: 'le.advena08@gmail.com', // Target email
+      from: 'Driveaway Car Rental <onboarding@resend.dev>',
+      to: process.env.RECIPIENT_EMAIL || 'le.advena08@gmail.com',
       subject: `New Booking Request: ${name} - ${vehicle}`,
       html: htmlContent,
     });
